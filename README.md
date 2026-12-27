@@ -18,8 +18,8 @@ https://raw.githubusercontent.com/Twfun/mihon-for-harmonyos-extebd/main/index.js
 
 - 云虫（原画）和雲蟲（原畫）分别提供中文和繁体目录。Honya 0.1.6 只显示插画，完整配文可在作品详情打开 WebView 查看。
 - ZealPlane 按单篇展示公开作品。Internet Archive 按卷展示早期漫画扫描件。
-- Renta! 亂搭提供官网首页所列卷次的公开试阅，不含购买、登录或限制级内容。
-- 顶漫画、IndianManga、Project Suki、MangaDraft、国漫吧及迁移至新域名的 Manga Ball 需要新增的客户端解析支持。原版 0.1.6 不能仅靠同步订阅启用这些规则。国漫吧的部分旧章节可能无法访问。
+- Renta! 亂搭支持新刊浏览和搜索。原版 0.1.6 只打开默认卷，默认卷没有试阅时可能无法阅读。补丁版只列出官网明确标注的普通级试阅卷。
+- 顶漫画、IndianManga、Project Suki、MangaDraft、国漫吧及迁移至新域名的 Manga Ball 需要新增的客户端解析支持。原版 0.1.6 不能仅靠同步订阅启用这些规则。国漫吧目录可加载，但图片服务器间歇返回 403 或 520。
 - 需要专用解析器的图源会标注兼容性要求。若提示不支持，请先检查客户端版本。部分站点只提供公开章节或试读。
 - Say Comics 的部分入口已跳转到无关域名，暂不建议使用，待确认有效地址后更新。
 
