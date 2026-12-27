@@ -27,6 +27,6 @@ https://raw.githubusercontent.com/Twfun/mihon-for-harmonyos-extebd/main/index.js
 
 - [index.json](index.json) 和 [index.min.json](index.min.json) 是同一份订阅清单，包含图源 ID、语言、版本、分级、格式要求及规则摘要。
 - [rules/](rules/) 存放单源 JSON 规则。[icons/](icons/) 存放图标，同站点的多语言规则可以共用图标。
-- 更新已有规则时保留 ID、递增版本号，并将两个索引中的 SHA-256 同步到对应规则文件。相对链接从当前订阅地址解析。更新时在规则链接末尾加上由摘要前 16 位生成的 `?rev=…`，减少旧缓存干扰。若摘要校验失败，请稍后重新同步。
+- 更新已有规则时保留 ID、递增版本号，并将两个索引中的 SHA-256 同步到对应规则文件。相对链接从当前订阅地址解析。本轮新增及更新的文件使用带版本的文件名，例如 `rules/renta.zh-hant.v1.0.1.json`。后续更新请一并更改文件名和索引中的相对路径，避免旧缓存影响安装。若摘要校验失败，请重新同步仓库后再试。
 
 图源信息和图标参考 [Keiyoushi 扩展目录](https://keiyoushi.github.io/extensions/) 及[上游项目](https://github.com/keiyoushi/extensions-source)。仓库不分发漫画文件、账号或会话凭据。
