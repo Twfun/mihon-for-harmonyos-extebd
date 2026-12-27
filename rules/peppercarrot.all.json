@@ -2,23 +2,25 @@
   "bookSourceName": "Pepper&Carrot",
   "bookSourceUrl": "https://www.peppercarrot.com",
   "bookSourceGroup": "all",
-  "exploreUrl": "主漫画译本::/en/webcomics/peppercarrot.html\n迷你奇幻剧场译本::/en/webcomics/miniFantasyTheater.html",
+  "exploreUrl": "主漫画译本::/en/webcomics/peppercarrot.html\n迷你奇幻剧场译本::/en/webcomics/miniFantasyTheater.html\n插图::/cn/artworks/artworks.html\n壁纸::/cn/wallpapers/index.html\n绘本::/cn/artworks/sketchbook.html\n杂项插图::/cn/artworks/misc.html\nFramasoft::/cn/artworks/framasoft.html",
   "ruleExplore": {
-    "bookList": "@css:ul.langmenu li",
-    "name": "@css:a span[dir]@text",
-    "bookUrl": "@css:a@href"
+    "bookList": "@css:ul.langmenu li a[href*=\"/webcomics/peppercarrot.html\"] || @css:a.translabutton[href*=\"/webcomics/miniFantasyTheater.html\"], ul.langmenu a[href*=\"/de/webcomics/miniFantasyTheater.html\"] || @css:html",
+    "name": "@css:.gallery-page-container .teaser h2@text || @css:article h2@text || @css:span[dir]@text || @text",
+    "bookUrl": "@href || @css:a.translabutton.active@href",
+    "coverUrl": "@css:meta[property=\"og:image\"]@content"
   },
   "ruleBookInfo": {
-    "name": "@css:.gallery-page-container .teaser h2@text",
-    "intro": "@css:.gallery-page-container .teaser .text-glow@text"
+    "name": "@css:.gallery-page-container .teaser h2@text || @css:article h2@text",
+    "intro": "@css:.gallery-page-container .teaser .text-glow@text",
+    "coverUrl": "@css:meta[property=\"og:image\"]@content"
   },
   "ruleToc": {
-    "chapterList": "@css:.gallery-page-container figure.translated figcaption",
-    "chapterName": "@css:a@text",
-    "chapterUrl": "@css:a@href"
+    "chapterList": "@css:.gallery-page-container figure.translated figcaption || @css:ul#gallery li || @css:a.translabutton.active[href*=\"/wallpapers/\"]",
+    "chapterName": "@css:img@alt || @css:a@text || @text",
+    "chapterUrl": "@href || @css:a@href"
   },
   "ruleContent": {
-    "content": "@css:.webcomic-page img[title]@src || @css:.mft-cv-panel img[src*=\"/panels/\"]@src || @css:#panel-all img@src"
+    "content": "@css:.webcomic-page img[title]@src || @css:.mft-cv-panel img[src*=\"/panels/\"]@src || @css:#panel-all img@src || @css:img[src*=\"/0_sources/0ther/\"]@src || @css:figure.thumbnail a[href*=\"/0_sources/0ther/wallpapers/hi-res/\"]@href"
   },
   "bookSourceType": 2
 }
