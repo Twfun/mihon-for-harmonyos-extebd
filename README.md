@@ -1,61 +1,30 @@
-# Mihon 鸿蒙版图源规则仓库
+# Honya 图源规则仓库
 
-为鸿蒙版 [Mihon](https://github.com/Twfun/mihon) 提供漫画图源规则。当前默认索引收录 **186** 条规则，支持使用本次移植所需运行时的鸿蒙版构建。部分来源仅支持官网公开章节或游客试阅。
+[Honya](https://github.com/Twfun/Honya) 是基于 [Mihon](https://github.com/mihonapp/mihon) 二次开发的鸿蒙原生漫画阅读器。这里维护可独立更新的图源规则，覆盖多语言、中文、简体中文和繁体中文等入口。
 
-## 订阅地址
+## 订阅
 
-在鸿蒙版 Mihon 的 **浏览 → 图源规则仓库 → 添加规则仓库** 中填入：
+在 Honya 的 **浏览 → 规则仓库 → 添加规则仓库** 中粘贴以下地址。
 
 ```text
 https://raw.githubusercontent.com/Twfun/mihon-for-harmonyos-extebd/main/index.json
 ```
 
-完整图源清单见 [仓库索引](index.json)。
+已订阅的用户点击「立即同步」，再到「可更新」中更新已安装的图源。无需移除原订阅或卸载图源。新图源可在「可安装」中按名称和语言查找。
 
-## 初始收录图源（43 条）
+## 图源与兼容性
 
-| 语种 | ID | 名称 | 分级 | 站点 | 简介 |
-| --- | --- | --- | --- | --- | --- |
-| `en` | `keiyoushi.en.arcrelight` | Arc-Relight | `safe` | https://arc-relight.com | 英文独立汉化组站，专注高质量翻译与重制日漫 |
-| `en` | `keiyoushi.en.assortedscans` | Assorted Scans | `safe` | https://assortedscans.com | 英文精选汉化站，聚合多组连载与完结日式漫画 |
-| `en` | `keiyoushi.en.cinblue` | Cin.blue | `nsfw` | https://cin.blue | 英文同人本与成年向彩色短篇漫画库 |
-| `en` | `keiyoushi.en.hentai1io` | Hentai1.io | `nsfw` | https://hentai1.io | 英文韩漫与同人成人向连载漫画站点 |
-| `en` | `keiyoushi.en.hentaihand` | HentaiHand | `nsfw` | https://hentaihand.com | 英文高清同人志、单行本与全彩短篇资料库 |
-| `en` | `keiyoushi.en.hentaixdickgirl` | HentaiXDickgirl | `nsfw` | https://hentaixdickgirl.com | 英文特定题材成年向韩漫与漫画站点 |
-| `en` | `keiyoushi.en.mangaeclipse` | Manga Eclipse | `safe` | https://mangaeclipse.com | 英文综合漫画阅读站，收录日漫、韩漫与奇幻连载 |
-| `en` | `keiyoushi.en.mangahot` | MangaHot | `nsfw` | https://mangahot.org | 英文全彩条漫与成年向韩漫更新站点 |
-| `en` | `keiyoushi.en.mangamaniacs` | MangaManiacs | `nsfw` | https://mangamaniacs.org | 英文耽美向与成年向日韩漫画站点 |
-| `en` | `keiyoushi.en.mangapill` | MangaPill | `mixed` | https://mangapill.com | 英文高清热门日漫、韩漫与经典完结漫画站 |
-| `en` | `keiyoushi.en.mangareadorg` | MangaRead.org | `mixed` | https://www.mangaread.org | 英文综合韩漫与日漫连载站点，涵盖重生奇幻等题材 |
-| `en` | `keiyoushi.en.manhuaplus` | Manhua Plus | `safe` | https://manhuaplus.com | 英文热门国漫、武侠仙侠与玄幻条漫站 |
-| `en` | `keiyoushi.en.manhuahot` | ManhuaHot | `safe` | https://manhuahot.com | 英文热门国漫与韩漫每日更新站 |
-| `en` | `keiyoushi.en.manhwahubto` | ManhwaHub.to | `nsfw` | https://manhwahub.to | 英文全彩成人向韩漫连载站点 |
-| `en` | `keiyoushi.en.orchisasia` | Orchisasia | `nsfw` | https://www.orchisasia.org | 英文成年向韩漫与同人条漫站点 |
-| `en` | `keiyoushi.en.paritehaber` | Paritehaber | `nsfw` | https://www.paritehaber.com | 英文全彩成人向韩漫资源站 |
-| `en` | `keiyoushi.en.petrotechsociety` | Petrotechsociety | `nsfw` | https://www.petrotechsociety.org | 英文全彩成年向韩漫镜像阅读站 |
-| `en` | `keiyoushi.en.pornhwaz` | Pornhwaz | `nsfw` | https://www.pornhwaz.com | 英文全彩韩漫与成年向条漫阅读站 |
-| `en` | `keiyoushi.en.saycomic` | Say Comics | `mixed` | https://saycomic.com | 英文全彩韩漫阅读站（站点限制每 5 秒拉取章节） |
-| `en` | `keiyoushi.en.saymanhwa` | SayManhwa | `mixed` | https://saymanhwa.net | 英文韩漫更新站（站点限制每 5 秒拉取章节） |
-| `en` | `keiyoushi.en.toonspace` | ToonSpace | `nsfw` | https://toon.space | 英文成人向同人志与全彩插画漫画站 |
-| `en` | `keiyoushi.en.webtoonscan` | WebtoonScan | `nsfw` | https://webtoonscan.org | 英文条漫与成年向全彩韩漫阅读站 |
-| `en` | `keiyoushi.en.yakshacomics` | YakshaComics | `safe` | https://yakshacomics.com | 英文热血战斗、奇幻与仙侠汉化漫画站 |
-| `en` | `keiyoushi.en.yaoihub` | Yaoihub | `nsfw` | https://yaoihub.org | 英文耽美与纯爱向漫画连载站点 |
-| `zh` | `keiyoushi.zh.cinblue` | Cin.blue | `nsfw` | https://cin.blue | 中文同人本与成年向彩色短篇漫画库 |
-| `zh` | `keiyoushi.zh.hentaihand` | HentaiHand | `nsfw` | https://hentaihand.com | 中文汉化同人志、单行本与全彩短篇资料库 |
-| `zh` | `keiyoushi.zh.toonspace` | ToonSpace | `nsfw` | https://toon.space | 中文成年向同人志与全彩漫画资源站 |
-| `zh` | `keiyoushi.zh.zerobyw` | zero搬运网 | `mixed` | http://www.zerobyw33.com | 中文综合漫展搬运站，收录海量连载与生肉汉化漫画 |
-| `zh` | `baozimanhua` | 包子漫画+ | `safe` | https://tw.webmota.com | 中文全彩国漫、韩漫与日漫免费在线阅读平台 |
-| `zh` | `hipmh` | 嬉皮漫畫 | `mixed` | https://m.hipmh.com | 繁体中文热门韩漫、少女与综合条漫阅读站 |
-| `zh` | `copymanga` | 拷贝漫画 | `safe` | https://api.2026copy.com | 中文高清日漫、轻改与热门连载漫画平台 |
-| `zh` | `keiyoushi.zh.ikanmh` | 漫小肆韓漫 | `nsfw` | https://ikanmh.xyz | 中文全彩韩漫在线阅读站，已合入同源镜像域名 |
-| `zh` | `keiyoushi.zh.manhuashe` | 漫画社 | `mixed` | https://www.311s.com | 中文综合漫画站，收录热门国漫、韩漫与完结作品 |
-| `zh` | `manwa2` | 漫蛙2+ | `mixed` | https://manwadz.cc | 中文高速全彩韩漫与热门条漫阅读站 |
-| `zh` | `keiyoushi.zh.guazimanhua` | 瓜子漫画 | `safe` | https://www.guazimanhua.com | 中文国漫、日漫与全彩韩漫高清在线阅读站 |
-| `zh` | `keiyoushi.zh.nnhanman` | 鸟鸟韩漫 | `nsfw` | https://nnhanman.xyz | 中文韩漫连载与完结作品在线阅读站 |
-| `zh` | `keiyoushi.zh.longjinman` | 龙禁漫 | `nsfw` | https://long52.com | 中文全彩韩漫与成年向条漫直连阅读站 |
-| `zh-Hans` | `keiyoushi.zh-hans.cartoon18` | Cartoon18 | `nsfw` | https://www.cartoon18.com | 简体中文韩漫与成年向漫画资源站 |
-| `zh-Hans` | `keiyoushi.zh-hans.saycomic` | Say Comics | `mixed` | https://saycomic.com | 简体中文全彩韩漫阅读站（站点限制每 5 秒拉取章节） |
-| `zh-Hans` | `keiyoushi.zh-hans.saymanhwa` | SayManhwa | `mixed` | https://saymanhwa.net | 简体中文韩漫更新站（站点限制每 5 秒拉取章节） |
-| `zh-Hant` | `keiyoushi.zh-hant.cartoon18` | Cartoon18 | `nsfw` | https://www.cartoon18.com | 繁体中文韩漫与成年向漫画资源站 |
-| `zh-Hant` | `keiyoushi.zh-hant.saycomic` | Say Comics | `mixed` | https://saycomic.com | 繁体中文全彩韩漫阅读站（站点限制每 5 秒拉取章节） |
-| `zh-Hant` | `keiyoushi.zh-hant.saymanhwa` | SayManhwa | `mixed` | https://saymanhwa.net | 繁体中文韩漫更新站（站点限制每 5 秒拉取章节） |
+[完整索引](index.json) 含 190 条规则，同一站点的不同语种或独立内容入口分开维护。客户端按内容分级和解析能力展示，实际可用范围还受站点权限与网络环境影响。
+
+- 云虫（原画）和雲蟲（原畫）分别提供中文和繁体目录。Honya 0.1.6 只显示插画，完整配文可在作品详情打开 WebView 查看。
+- ZealPlane 按单篇展示公开作品。Internet Archive 按卷展示早期漫画扫描件。
+- 需要专用解析器的图源会标注兼容性要求。若提示不支持，请先检查客户端版本。部分站点只提供公开章节或试读。
+- Say Comics 的部分入口已跳转到无关域名，暂不建议使用，待确认有效地址后更新。
+
+## 仓库内容
+
+- [index.json](index.json) 和 [index.min.json](index.min.json) 是同一份订阅清单，包含图源 ID、语言、版本、分级、格式要求及规则摘要。
+- [rules/](rules/) 存放单源 JSON 规则。[icons/](icons/) 存放图标，同站点的多语言规则可以共用图标。
+- 更新已有规则时保留 ID、递增版本号，并将两个索引中的 SHA-256 同步到对应规则文件。相对链接从当前订阅地址解析。
+
+图源信息和图标参考 [Keiyoushi 扩展目录](https://keiyoushi.github.io/extensions/) 及[上游项目](https://github.com/keiyoushi/extensions-source)。仓库不分发漫画文件、账号或会话凭据。
