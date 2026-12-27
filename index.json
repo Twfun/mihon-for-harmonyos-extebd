@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
-  "repoName": "Mihon HarmonyOS 图源规则仓",
-  "updatedAt": "2026-11-18",
+  "repoName": "Honya 图源规则仓库",
+  "updatedAt": "2026-12-27",
   "rules": [
     {
       "id": "keiyoushi.en.arcrelight",
@@ -451,7 +451,10 @@
       "description": "繁体中文热门韩漫、少女与综合条漫阅读站",
       "nsfw": false,
       "contentWarning": "mixed",
-      "iconUrl": "icons/zh.xipimanhua.png"
+      "iconUrl": "icons/zh.xipimanhua.png",
+      "requiredFormats": {
+        "contentFormat": "hipmh-v2"
+      }
     },
     {
       "id": "keiyoushi.zh.ikanmh",
@@ -496,7 +499,10 @@
       "description": "中文高速全彩韩漫与热门条漫阅读站",
       "nsfw": false,
       "contentWarning": "mixed",
-      "iconUrl": "icons/zh.manwamanhua.png"
+      "iconUrl": "icons/zh.manwamanhua.png",
+      "requiredFormats": {
+        "imageFormat": "manwa-public"
+      }
     },
     {
       "id": "keiyoushi.zh.guazimanhua",
@@ -976,7 +982,10 @@
       "description": "NamiComi 简体中文公开游客入口，每部目录最多读取 200 条。阅读前检查游客权限。",
       "contentWarning": "safe",
       "nsfw": false,
-      "iconUrl": "icons/all.namicomi.png"
+      "iconUrl": "icons/all.namicomi.png",
+      "requiredFormats": {
+        "contentFormat": "namicomi-public"
+      }
     },
     {
       "id": "keiyoushi.zh-hant.namicomi",
@@ -991,7 +1000,10 @@
       "description": "NamiComi 繁體中文公开游客入口，每部目录最多读取 200 条。阅读前检查游客权限。",
       "contentWarning": "safe",
       "nsfw": false,
-      "iconUrl": "icons/all.namicomi.png"
+      "iconUrl": "icons/all.namicomi.png",
+      "requiredFormats": {
+        "contentFormat": "namicomi-public"
+      }
     },
     {
       "id": "keiyoushi.all.manga18fx",
@@ -1111,7 +1123,10 @@
       "description": "支持快看官网公开作品目录和网站确认游客可读的免费章节。锁定章节保留标记，不读取页图。",
       "contentWarning": "safe",
       "nsfw": false,
-      "iconUrl": "icons/zh.kuaikanmanhua.png"
+      "iconUrl": "icons/zh.kuaikanmanhua.png",
+      "requiredFormats": {
+        "contentFormat": "kuaikan-public-ssr"
+      }
     },
     {
       "id": "keiyoushi.zh.yiqiqimanhua",
@@ -1306,7 +1321,10 @@
       "sha256": "3bcfed67e1f5de21554ec9222df35eb493f1164e2854d8a74a26d54bb7ba75ef",
       "contentWarning": "mixed",
       "nsfw": false,
-      "iconUrl": "icons/all.mangadex.png"
+      "iconUrl": "icons/all.mangadex.png",
+      "requiredFormats": {
+        "contentFormat": "mangadex-at-home"
+      }
     },
     {
       "id": "keiyoushi.zh-hans.mangadex",
@@ -1321,7 +1339,10 @@
       "description": "公开漫画列表、简体中文译本及静态页图。每部作品目录最多读取 500 条。",
       "contentWarning": "mixed",
       "nsfw": false,
-      "iconUrl": "icons/all.mangadex.png"
+      "iconUrl": "icons/all.mangadex.png",
+      "requiredFormats": {
+        "contentFormat": "mangadex-at-home"
+      }
     },
     {
       "id": "keiyoushi.zh-hant.mangadex",
@@ -1336,7 +1357,10 @@
       "description": "公开漫画列表、繁體中文译本及静态页图。每部作品目录最多读取 500 条。",
       "contentWarning": "mixed",
       "nsfw": false,
-      "iconUrl": "icons/all.mangadex.png"
+      "iconUrl": "icons/all.mangadex.png",
+      "requiredFormats": {
+        "contentFormat": "mangadex-at-home"
+      }
     },
     {
       "id": "keiyoushi.zh.pornpics",
@@ -1484,7 +1508,10 @@
       "description": "官方匿名会话，仅开放站点明确标记免费的章节",
       "contentWarning": "mixed",
       "nsfw": false,
-      "iconUrl": "icons/zh.tongli.png"
+      "iconUrl": "icons/zh.tongli.png",
+      "requiredFormats": {
+        "contentFormat": "tongli-guest"
+      }
     },
     {
       "id": "keiyoushi.all.yaoimangaonline",
@@ -1544,7 +1571,10 @@
       "description": "官网游客公开作品，按语言保留独立版本并标明版本来源；仅读取明确公开且 normal 的版本和章节。每部最多 64 个版本，每版本最多 20 页、每页 1000 条目录，超限明确报错。",
       "contentWarning": "mixed",
       "nsfw": true,
-      "iconUrl": "icons/all.xcomic.png"
+      "iconUrl": "icons/all.xcomic.png",
+      "requiredFormats": {
+        "contentFormat": "xcomic-public"
+      }
     },
     {
       "id": "keiyoushi.zh-hant.xcomic",
@@ -1559,7 +1589,10 @@
       "description": "官网游客公开作品，按语言保留独立版本并标明版本来源；仅读取明确公开且 normal 的版本和章节。每部最多 64 个版本，每版本最多 20 页、每页 1000 条目录，超限明确报错。",
       "contentWarning": "mixed",
       "nsfw": true,
-      "iconUrl": "icons/all.xcomic.png"
+      "iconUrl": "icons/all.xcomic.png",
+      "requiredFormats": {
+        "contentFormat": "xcomic-public"
+      }
     },
     {
       "id": "keiyoushi.all.hentai3",
@@ -1574,7 +1607,10 @@
       "description": "公开完整图集，按站点规则恢复原图文件名",
       "contentWarning": "nsfw",
       "nsfw": true,
-      "iconUrl": "icons/all.hentai3.png"
+      "iconUrl": "icons/all.hentai3.png",
+      "requiredFormats": {
+        "contentFormat": "3hentai-full"
+      }
     },
     {
       "id": "keiyoushi.zh.hentai3",
@@ -1589,7 +1625,10 @@
       "description": "公开中文分类完整图集；原站名称加语言组合搜索异常，暂仅分类浏览",
       "contentWarning": "nsfw",
       "nsfw": true,
-      "iconUrl": "icons/all.hentai3.png"
+      "iconUrl": "icons/all.hentai3.png",
+      "requiredFormats": {
+        "contentFormat": "3hentai-full"
+      }
     },
     {
       "id": "keiyoushi.zh-hans.dlsite.preview",
@@ -1634,7 +1673,10 @@
       "description": "官网游客公开作品，通用中文 zh 按语言保留独立版本并标明版本来源；仅读取明确公开且 normal 的版本和章节。每部最多 64 个版本，每版本最多 20 页、每页 1000 条目录，超限明确报错。",
       "contentWarning": "mixed",
       "nsfw": true,
-      "iconUrl": "icons/all.xcomic.png"
+      "iconUrl": "icons/all.xcomic.png",
+      "requiredFormats": {
+        "contentFormat": "xcomic-public"
+      }
     },
     {
       "id": "keiyoushi.all.hentairox",
@@ -1649,7 +1691,10 @@
       "contentWarning": "nsfw",
       "nsfw": true,
       "description": "HentaiRox 全语言公开图集；需支持 hentairox-public 页图格式的新版客户端。",
-      "iconUrl": "icons/all.hentairox.png"
+      "iconUrl": "icons/all.hentairox.png",
+      "requiredFormats": {
+        "contentFormat": "hentairox-public"
+      }
     },
     {
       "id": "keiyoushi.zh.nhentaiwebsite",
@@ -1664,7 +1709,10 @@
       "description": "公开中文分类与完整图集",
       "contentWarning": "nsfw",
       "nsfw": true,
-      "iconUrl": "icons/all.nhentaiwebsite.png"
+      "iconUrl": "icons/all.nhentaiwebsite.png",
+      "requiredFormats": {
+        "contentFormat": "nhentai-website-full"
+      }
     },
     {
       "id": "keiyoushi.zh-hant.creativecomic",
@@ -1679,7 +1727,10 @@
       "description": "使用官方無帳號游客接口，保留完整公開目錄，需授權章節標示鎖定。目錄與閱讀接口均明確 is_free=1 或 sales_plan=0 且官方 code=0 才讀頁；每次取圖重新驗證，傳輸材料僅存於記憶體。",
       "contentWarning": "mixed",
       "nsfw": false,
-      "iconUrl": "icons/zh.creativecomic.png"
+      "iconUrl": "icons/zh.creativecomic.png",
+      "requiredFormats": {
+        "contentFormat": "ccc-public"
+      }
     },
     {
       "id": "copymanga",
@@ -1694,7 +1745,10 @@
       "description": "公开游客完整章节分组，依原站words还原全部页序",
       "nsfw": false,
       "contentWarning": "mixed",
-      "iconUrl": "icons/zh.kaobeimanhua.png"
+      "iconUrl": "icons/zh.kaobeimanhua.png",
+      "requiredFormats": {
+        "contentFormat": "copymanga-public"
+      }
     },
     {
       "id": "keiyoushi.zh.hcomic",
@@ -1709,7 +1763,10 @@
       "description": "公开目录、名称搜索与完整中文图集",
       "contentWarning": "nsfw",
       "nsfw": true,
-      "iconUrl": "icons/zh.hcomic.png"
+      "iconUrl": "icons/zh.hcomic.png",
+      "requiredFormats": {
+        "contentFormat": "hcomic-public"
+      }
     },
     {
       "id": "keiyoushi.all.mitaku",
@@ -1769,7 +1826,10 @@
       "description": "使用官網匿名網頁公開客戶端識別與中文cn內容，保留需授權目錄。每次讀章重取官方回應；僅整章明確免費、公開、頁數完整且每頁無付費/阻擋標誌時讀圖。短時官方圖片URL到期後需重新載入章節。官網cn分類實際包含簡繁中文。",
       "contentWarning": "mixed",
       "nsfw": false,
-      "iconUrl": "icons/all.globalcomix.png"
+      "iconUrl": "icons/all.globalcomix.png",
+      "requiredFormats": {
+        "contentFormat": "globalcomix-public"
+      }
     },
     {
       "id": "keiyoushi.zh-hans.tencentcomics",
@@ -1784,7 +1844,10 @@
       "description": "官网公开目录与官方手机名称搜索；需授权章节明确标记。受限静态解析公开DATA和已验证nonce算术语法，不执行远端JS；仅comic/chapter匹配且canRead=true时读取图片。未知语法明确失败，暂不支持额外浏览器探测表达式。",
       "contentWarning": "mixed",
       "nsfw": false,
-      "iconUrl": "icons/zh.tencentcomics.png"
+      "iconUrl": "icons/zh.tencentcomics.png",
+      "requiredFormats": {
+        "contentFormat": "tencent-public-data"
+      }
     },
     {
       "id": "keiyoushi.all.taddyink",
@@ -1799,7 +1862,10 @@
       "description": "官方無帳號公開 SSS 圖書資料與官方 ay1 圖片服務，按章節UUID讀完整stories，依發佈時間排序。每部最多2000章，每章最多1000頁。實測含KIDS及ADULTS分級，與上游safe標註不同，據實列混合內容。未知外部托管圖域明確失敗。",
       "contentWarning": "mixed",
       "nsfw": false,
-      "iconUrl": "icons/all.taddyink.png"
+      "iconUrl": "icons/all.taddyink.png",
+      "requiredFormats": {
+        "contentFormat": "taddy-public"
+      }
     },
     {
       "id": "keiyoushi.all.hentaifox",
@@ -1814,7 +1880,10 @@
       "description": "公开目录与完整图集",
       "contentWarning": "nsfw",
       "nsfw": true,
-      "iconUrl": "icons/all.hentaifox.png"
+      "iconUrl": "icons/all.hentaifox.png",
+      "requiredFormats": {
+        "contentFormat": "hentaifox-public"
+      }
     },
     {
       "id": "keiyoushi.zh.hentaifox",
@@ -1829,7 +1898,10 @@
       "description": "公开目录与完整图集",
       "contentWarning": "nsfw",
       "nsfw": true,
-      "iconUrl": "icons/all.hentaifox.png"
+      "iconUrl": "icons/all.hentaifox.png",
+      "requiredFormats": {
+        "contentFormat": "hentaifox-public"
+      }
     },
     {
       "id": "keiyoushi.all.nhentaito",
@@ -1844,7 +1916,10 @@
       "description": "公开目录与完整图集",
       "contentWarning": "nsfw",
       "nsfw": true,
-      "iconUrl": "icons/shared.galleryadults.png"
+      "iconUrl": "icons/shared.galleryadults.png",
+      "requiredFormats": {
+        "contentFormat": "nhentai-to-full"
+      }
     },
     {
       "id": "keiyoushi.zh.nhentaito",
@@ -1859,7 +1934,10 @@
       "description": "公开目录与完整图集，中文分类浏览",
       "contentWarning": "nsfw",
       "nsfw": true,
-      "iconUrl": "icons/shared.galleryadults.png"
+      "iconUrl": "icons/shared.galleryadults.png",
+      "requiredFormats": {
+        "contentFormat": "nhentai-to-full"
+      }
     },
     {
       "id": "keiyoushi.all.hentaizap",
@@ -1874,7 +1952,10 @@
       "contentWarning": "nsfw",
       "nsfw": true,
       "description": "与 HentaiRox 部分英文图集镜像重合，保留其未覆盖的韩语等独立入口；需新版公开页图格式。",
-      "iconUrl": "icons/all.hentaizap.png"
+      "iconUrl": "icons/all.hentaizap.png",
+      "requiredFormats": {
+        "contentFormat": "hentaizap-public"
+      }
     },
     {
       "id": "keiyoushi.all.comicklive",
@@ -1889,7 +1970,10 @@
       "contentWarning": "nsfw",
       "nsfw": true,
       "description": "Comick 全语言公开排行及阅读入口，需支持 comick-public 格式的新版客户端。",
-      "iconUrl": "icons/all.comicklive.png"
+      "iconUrl": "icons/all.comicklive.png",
+      "requiredFormats": {
+        "contentFormat": "comick-public"
+      }
     },
     {
       "id": "keiyoushi.all.ososedki",
@@ -1934,7 +2018,10 @@
       "description": "同一原版Twicomi圖源的作者搜尋與合集模式，與公開單帖入口合計一個上游圖源。每作者500帖/頁，最多20頁10000帖，逐頁和總數完整核對；僅保留明確未隱藏作者及未忽略帖。超限、重複或變化明確失敗。",
       "contentWarning": "mixed",
       "nsfw": false,
-      "iconUrl": "icons/all.twicomi.png"
+      "iconUrl": "icons/all.twicomi.png",
+      "requiredFormats": {
+        "contentFormat": "twicomi-authors"
+      }
     },
     {
       "id": "keiyoushi.all.nhentaixxx",
@@ -1949,7 +2036,10 @@
       "description": "公开目录、名称搜索与完整图集",
       "contentWarning": "nsfw",
       "nsfw": true,
-      "iconUrl": "icons/shared.galleryadults.png"
+      "iconUrl": "icons/shared.galleryadults.png",
+      "requiredFormats": {
+        "contentFormat": "nhentai-xxx-public"
+      }
     },
     {
       "id": "keiyoushi.zh.nhentaixxx",
@@ -1964,7 +2054,10 @@
       "description": "公开目录、名称搜索与完整图集，逐条中文语言标记筛选",
       "contentWarning": "nsfw",
       "nsfw": true,
-      "iconUrl": "icons/shared.galleryadults.png"
+      "iconUrl": "icons/shared.galleryadults.png",
+      "requiredFormats": {
+        "contentFormat": "nhentai-xxx-public"
+      }
     },
     {
       "id": "keiyoushi.zh.mangalotus",
@@ -1994,7 +2087,10 @@
       "description": "公開相冊與完整分頁合集，保留原站簽名頁圖",
       "contentWarning": "nsfw",
       "nsfw": true,
-      "iconUrl": "icons/zh.wnacg.png"
+      "iconUrl": "icons/zh.wnacg.png",
+      "requiredFormats": {
+        "contentFormat": "wnacg-public"
+      }
     },
     {
       "id": "keiyoushi.all.ithinkilikeyou",
@@ -2024,7 +2120,10 @@
       "contentWarning": "nsfw",
       "nsfw": true,
       "description": "Hentai.name 全语言公开图集；需支持 hentainame-public 完整正文图格式的新版客户端。",
-      "iconUrl": "icons/all.hentainame.png"
+      "iconUrl": "icons/all.hentainame.png",
+      "requiredFormats": {
+        "contentFormat": "hentainame-public"
+      }
     },
     {
       "id": "keiyoushi.all.kusowanka",
@@ -2039,7 +2138,10 @@
       "description": "官網無帳號公開圖片。列表排除blacklisted與影片，閱讀前拒絕會員提示，只按正式Original image size按鈕讀原圖。文字檢索沿用原版標籤名稱→ID兩階段，支援逗號多標籤及-排除；藝術家/角色等額外進階篩選待映射。",
       "contentWarning": "nsfw",
       "nsfw": true,
-      "iconUrl": "icons/all.kusowanka.png"
+      "iconUrl": "icons/all.kusowanka.png",
+      "requiredFormats": {
+        "contentFormat": "kusowanka-public"
+      }
     },
     {
       "id": "keiyoushi.all.historyofhyrule",
@@ -2054,7 +2156,10 @@
       "contentWarning": "mixed",
       "nsfw": false,
       "description": "官方公開出版物檔案，支援八類目及名稱檢索。保留同一出版物的已連結語言版本，正文依數字與字母頁序，重複頁優先使用非 PNG，略過未取得出版物。",
-      "iconUrl": "icons/all.historyofhyrule.png"
+      "iconUrl": "icons/all.historyofhyrule.png",
+      "requiredFormats": {
+        "contentFormat": "historyofhyrule-public"
+      }
     },
     {
       "id": "keiyoushi.zh.mangaball",
@@ -2069,7 +2174,10 @@
       "contentWarning": "mixed",
       "nsfw": false,
       "description": "官方公開中文目錄，僅顯示公開發布的各種中文語碼章節。目錄使用同站只讀 POST。目前支援已實測的 chikorita.red-and-blue.net 公開頁圖。不含瀏覽次數回報，超過現有響應上限的目錄待支持。 官方明列的封面鏡像優先，原相簿封面主機在抽樣中返回 HTTP 403。",
-      "iconUrl": "icons/all.mangaball.png"
+      "iconUrl": "icons/all.mangaball.png",
+      "requiredFormats": {
+        "contentFormat": "mangaball-public"
+      }
     },
     {
       "id": "keiyoushi.zh.relamanhua",
@@ -2084,7 +2192,10 @@
       "contentWarning": "mixed",
       "nsfw": false,
       "description": "官方公開免費作品分類與名稱搜尋。保留默認、單行本、全彩等獨立目錄，逐頁核對章節歸屬。讀圖以官方 is_lock 嚴格布林值為準，需授權章節的樣圖不載入。",
-      "iconUrl": "icons/zh.relamanhua.png"
+      "iconUrl": "icons/zh.relamanhua.png",
+      "requiredFormats": {
+        "contentFormat": "relamanhua-public"
+      }
     },
     {
       "id": "keiyoushi.all.comicfury",
@@ -2099,7 +2210,10 @@
       "contentWarning": "mixed",
       "nsfw": false,
       "description": "官方公开作品检索与热门/最新目录。支持站内平面与分组归档，以及关闭站内阅读时同作品的作者公开布局。读取选中漫画页的原图切片，保留官方内容限制。",
-      "iconUrl": "icons/all.comicfury.png"
+      "iconUrl": "icons/all.comicfury.png",
+      "requiredFormats": {
+        "contentFormat": "comicfury-public"
+      }
     },
     {
       "id": "keiyoushi.zh.comicfury",
@@ -2114,7 +2228,10 @@
       "contentWarning": "mixed",
       "nsfw": false,
       "description": "官方公开作品检索与热门/最新目录。支持站内平面与分组归档，以及关闭站内阅读时同作品的作者公开布局。读取选中漫画页的原图切片，保留官方内容限制。",
-      "iconUrl": "icons/all.comicfury.png"
+      "iconUrl": "icons/all.comicfury.png",
+      "requiredFormats": {
+        "contentFormat": "comicfury-public"
+      }
     },
     {
       "id": "keiyoushi.zh.zaimanhua",
@@ -2128,7 +2245,10 @@
       "sha256": "61fdbf9e31f16cd1997313bbc8909a320cf47f9da6eec9177d30114c47463250",
       "contentWarning": "safe",
       "description": "官方匿名公开排行、最新、搜索、作品详情与已公开章节目录。读图核对作品、章节与游客 canRead 字段。图片地址失效时可从阅读器刷新本章图片地址。",
-      "iconUrl": "icons/zh.zaimanhua.png"
+      "iconUrl": "icons/zh.zaimanhua.png",
+      "requiredFormats": {
+        "contentFormat": "zaimanhua-public"
+      }
     },
     {
       "id": "keiyoushi.all.lemoon",
@@ -2143,7 +2263,10 @@
       "sha256": "c34ede1ae30cbf86b72dca8a5c5ea0db525bfdfec0936dcb7937c65983e30723",
       "contentWarning": "mixed",
       "nsfw": false,
-      "iconUrl": "icons/all.lemoon.png"
+      "iconUrl": "icons/all.lemoon.png",
+      "requiredFormats": {
+        "contentFormat": "lemoon-public"
+      }
     },
     {
       "id": "keiyoushi.zh.terrahistoricus",
@@ -2158,7 +2281,10 @@
       "sha256": "4baeacb64a91f7e1021041a0f97bf6b9f3015847fa775521a65f68fd70169cc9",
       "contentWarning": "safe",
       "nsfw": false,
-      "iconUrl": "icons/zh.terrahistoricus.png"
+      "iconUrl": "icons/zh.terrahistoricus.png",
+      "requiredFormats": {
+        "contentFormat": "terra-historicus-public"
+      }
     },
     {
       "id": "keiyoushi.zh-hant.mangadot",
@@ -2173,7 +2299,10 @@
       "sha256": "d1122ab1a834ed5f76c88e5dc0c8ef2d83abb83e1b192f4d8bde57a71f5b7279",
       "contentWarning": "mixed",
       "nsfw": false,
-      "iconUrl": "icons/all.mangadotnet.png"
+      "iconUrl": "icons/all.mangadotnet.png",
+      "requiredFormats": {
+        "contentFormat": "mangadot-public"
+      }
     },
     {
       "id": "keiyoushi.zh-hans.iqiyi",
@@ -2188,7 +2317,10 @@
       "sha256": "a5f9217cfacb95826cf87fbd5820d42f08e623d21cfbdf058829a6822b9db18c",
       "contentWarning": "safe",
       "nsfw": false,
-      "iconUrl": "icons/zh.iqiyi.png"
+      "iconUrl": "icons/zh.iqiyi.png",
+      "requiredFormats": {
+        "contentFormat": "iqiyi-public"
+      }
     },
     {
       "id": "keiyoushi.zh.komiic",
@@ -2203,7 +2335,10 @@
       "contentWarning": "mixed",
       "nsfw": false,
       "description": "Komiic 官方公共 GraphQL 游客模式，热门、近期更新、名称搜索、卷与章节。图片使用官网同页 Referer，并遵从站方游客额度。",
-      "iconUrl": "icons/zh.komiic.png"
+      "iconUrl": "icons/zh.komiic.png",
+      "requiredFormats": {
+        "contentFormat": "komiic-public"
+      }
     },
     {
       "id": "keiyoushi.all.cubari",
@@ -2218,7 +2353,10 @@
       "sha256": "b70ea93443dd0322ad8e68bb253462491a5ddc19a801be8d4f46589826ca17b9",
       "contentWarning": "mixed",
       "nsfw": false,
-      "iconUrl": "icons/all.cubari.png"
+      "iconUrl": "icons/all.cubari.png",
+      "requiredFormats": {
+        "contentFormat": "cubari-public-link"
+      }
     },
     {
       "id": "keiyoushi.zh.mangadot",
@@ -2233,7 +2371,10 @@
       "sha256": "fcd8bdb23eead94ada6e392e9aab0d527b2432ae54e28b20dd3e5353cea4ffba",
       "contentWarning": "mixed",
       "nsfw": false,
-      "iconUrl": "icons/all.mangadotnet.png"
+      "iconUrl": "icons/all.mangadotnet.png",
+      "requiredFormats": {
+        "contentFormat": "mangadot-public"
+      }
     },
     {
       "id": "keiyoushi.all.hentaienvy",
@@ -2248,7 +2389,10 @@
       "sha256": "ad396cf6463ee01090cea55660bb0c041be9fef58fac0a8cc70ce2829b0731f1",
       "contentWarning": "nsfw",
       "nsfw": true,
-      "iconUrl": "icons/all.hentaienvy.png"
+      "iconUrl": "icons/all.hentaienvy.png",
+      "requiredFormats": {
+        "contentFormat": "hentaienvy-public"
+      }
     },
     {
       "id": "keiyoushi.zh.cmanhua",
@@ -2263,7 +2407,10 @@
       "contentWarning": "mixed",
       "nsfw": false,
       "description": "官方公开游客热门、最近更新、搜索、详情与章节。按原网页导航提交同源 ASP.NET 分页和章节区间表单，无需登录。",
-      "iconUrl": "icons/zh.cmanhua.png"
+      "iconUrl": "icons/zh.cmanhua.png",
+      "requiredFormats": {
+        "contentFormat": "cmanhua-public"
+      }
     },
     {
       "id": "keiyoushi.zh.baozimhorg",
@@ -2278,7 +2425,10 @@
       "contentWarning": "safe",
       "nsfw": false,
       "description": "GoDa 官网公开游客热门、最新、名称搜索、作品与完整公开目录。静态解码站方图片列表并校验作品、章节归属和连续页序。",
-      "iconUrl": "icons/shared.goda.png"
+      "iconUrl": "icons/shared.goda.png",
+      "requiredFormats": {
+        "contentFormat": "goda-public"
+      }
     },
     {
       "id": "keiyoushi.all.rokuhentai",
@@ -2293,7 +2443,10 @@
       "sha256": "efd57ff5b686f3b2f69aecbdcc0ff9a59dfa09123d0a57ab9bc91d54c74b9339",
       "contentWarning": "nsfw",
       "nsfw": true,
-      "iconUrl": "icons/all.rokuhentai.png"
+      "iconUrl": "icons/all.rokuhentai.png",
+      "requiredFormats": {
+        "contentFormat": "roku-public"
+      }
     },
     {
       "id": "keiyoushi.zh.mh160",
@@ -2308,7 +2461,10 @@
       "contentWarning": "safe",
       "nsfw": false,
       "description": "官方移动页公开热门与最新目录及章节图片。读取官网 qTcms 静态图清单，尊重已下架标记。源站名称搜索暂未恢复。",
-      "iconUrl": "icons/zh.mh160.png"
+      "iconUrl": "icons/zh.mh160.png",
+      "requiredFormats": {
+        "contentFormat": "mh160-public"
+      }
     },
     {
       "id": "keiyoushi.all.fourkhd",
@@ -2338,7 +2494,10 @@
       "sha256": "55d9c3f7a23a50bd13474d3cdccfe5581fc2efab78eb5cfe528a8148307f2f9d",
       "contentWarning": "mixed",
       "nsfw": false,
-      "iconUrl": "icons/zh.utifa.png"
+      "iconUrl": "icons/zh.utifa.png",
+      "requiredFormats": {
+        "contentFormat": "utifa-public"
+      }
     },
     {
       "id": "keiyoushi.zh.comicabc",
@@ -2353,7 +2512,10 @@
       "sha256": "a1dd2b91b7eb435bc8cf20fc245c760666081f5e0e25521f33b013effd4ac143",
       "contentWarning": "safe",
       "nsfw": false,
-      "iconUrl": "icons/zh.comicabc.png"
+      "iconUrl": "icons/zh.comicabc.png",
+      "requiredFormats": {
+        "contentFormat": "comicabc-public"
+      }
     },
     {
       "id": "keiyoushi.all.doudoudoujin",
@@ -2368,7 +2530,10 @@
       "sha256": "a71ac5fcfc4c02577832cb07bfb6b2658142cf6a218bcfc1e33bcdb6e402945c",
       "contentWarning": "mixed",
       "nsfw": false,
-      "iconUrl": "icons/all.doudoudoujin.png"
+      "iconUrl": "icons/all.doudoudoujin.png",
+      "requiredFormats": {
+        "contentFormat": "doudoudoujin-public"
+      }
     },
     {
       "id": "keiyoushi.zh.manhuawu",
@@ -2383,7 +2548,10 @@
       "contentWarning": "safe",
       "nsfw": false,
       "description": "漫画屋官网游客搜索、最近更新与公开章节。读图只使用官网标注免费且无需会员的章节。",
-      "iconUrl": "icons/zh.manhuawu.png"
+      "iconUrl": "icons/zh.manhuawu.png",
+      "requiredFormats": {
+        "contentFormat": "manhuawu-public"
+      }
     },
     {
       "id": "keiyoushi.zh.manben",
@@ -2398,7 +2566,10 @@
       "contentWarning": "safe",
       "nsfw": false,
       "description": "漫本官网游客热门、最新、搜索和详情。使用官网滚动阅读模式获取允许游客阅读的完整页图。",
-      "iconUrl": "icons/zh.manben.png"
+      "iconUrl": "icons/zh.manben.png",
+      "requiredFormats": {
+        "contentFormat": "manben-public"
+      }
     },
     {
       "id": "keiyoushi.zh.hanabimanga",
@@ -2413,7 +2584,10 @@
       "sha256": "6facec53906bea455feb7ba1546f1feb438079d613ac4a24555e61bd623e0df2",
       "contentWarning": "mixed",
       "nsfw": false,
-      "iconUrl": "icons/zh.hanabimanga.png"
+      "iconUrl": "icons/zh.hanabimanga.png",
+      "requiredFormats": {
+        "contentFormat": "hanabi-public"
+      }
     },
     {
       "id": "keiyoushi.all.ahrigallery",
@@ -2428,7 +2602,10 @@
       "sha256": "eb006b375feccc098e27db4048458fcc760be7b18e611a34fb813d23808a76b1",
       "contentWarning": "nsfw",
       "nsfw": true,
-      "iconUrl": "icons/all.ahrigallery.png"
+      "iconUrl": "icons/all.ahrigallery.png",
+      "requiredFormats": {
+        "contentFormat": "ahri-gallery-public"
+      }
     },
     {
       "id": "keiyoushi.zh.92mh",
@@ -2443,7 +2620,10 @@
       "contentWarning": "mixed",
       "nsfw": false,
       "description": "92漫画官网游客热门、最新、搜索及作品目录。读取官网允许游客免费阅读的页面图清单。",
-      "iconUrl": "icons/zh.jiuermanhua.png"
+      "iconUrl": "icons/zh.jiuermanhua.png",
+      "requiredFormats": {
+        "contentFormat": "sin92-public"
+      }
     },
     {
       "id": "keiyoushi.zh.dm5",
@@ -2458,7 +2638,10 @@
       "sha256": "eb408fa6032891cae5b980c3ae2de596db5ce2f88b371ee358051ad6b11905a1",
       "contentWarning": "mixed",
       "nsfw": false,
-      "iconUrl": "icons/zh.dm5.png"
+      "iconUrl": "icons/zh.dm5.png",
+      "requiredFormats": {
+        "contentFormat": "dm5-public"
+      }
     },
     {
       "id": "keiyoushi.zh.90mh",
@@ -2473,7 +2656,10 @@
       "contentWarning": "mixed",
       "nsfw": false,
       "description": "90漫画网官网游客热门、最新、搜索和目录。可读取站点允许游客阅读且提供完整图清单的公开章节。有些章页官网暂时返回错误。",
-      "iconUrl": "icons/zh.jiulingmanhua.png"
+      "iconUrl": "icons/zh.jiulingmanhua.png",
+      "requiredFormats": {
+        "contentFormat": "sin90-public"
+      }
     },
     {
       "id": "keiyoushi.all.toonlook",
@@ -2488,7 +2674,10 @@
       "sha256": "dd6a99a090518bc6031ab2b67e9b67de2d060da2c5e8dccaecc935e0cb4bdb35",
       "contentWarning": "nsfw",
       "nsfw": true,
-      "iconUrl": "icons/all.toonlook.png"
+      "iconUrl": "icons/all.toonlook.png",
+      "requiredFormats": {
+        "contentFormat": "toonlook-public"
+      }
     },
     {
       "id": "keiyoushi.zh.mangatoon",
@@ -2503,7 +2692,10 @@
       "sha256": "5a9da009b37db58b359684d6d6eb8f41fb823421ea99d65b30a8eca86e7b346a",
       "contentWarning": "safe",
       "nsfw": false,
-      "iconUrl": "icons/all.mangatoon.png"
+      "iconUrl": "icons/all.mangatoon.png",
+      "requiredFormats": {
+        "contentFormat": "mangatoon-public"
+      }
     },
     {
       "id": "keiyoushi.zh.mangabz",
@@ -2518,7 +2710,10 @@
       "sha256": "27d4f094225c59449920fc953ad9ba27ce41ebd0218a877a8e413575be979b4b",
       "contentWarning": "safe",
       "nsfw": false,
-      "iconUrl": "icons/zh.mangabz.png"
+      "iconUrl": "icons/zh.mangabz.png",
+      "requiredFormats": {
+        "contentFormat": "mangabz-public"
+      }
     },
     {
       "id": "keiyoushi.zh.toptoon",
@@ -2533,7 +2728,10 @@
       "sha256": "faa8e2c2b9c9003647f9b5eb2111fd55c1e63ee6b7bc74b13aaaf3dbe7cb5041",
       "contentWarning": "mixed",
       "nsfw": false,
-      "iconUrl": "icons/zh.toptoon.png"
+      "iconUrl": "icons/zh.toptoon.png",
+      "requiredFormats": {
+        "contentFormat": "toptoon-public"
+      }
     },
     {
       "id": "keiyoushi.all.junmeitu",
@@ -2548,7 +2746,10 @@
       "sha256": "e53300f596e3467c79d24243b9125ad6b7ff116e4610ca598871bef7a10bf993",
       "contentWarning": "nsfw",
       "nsfw": true,
-      "iconUrl": "icons/all.junmeitu.png"
+      "iconUrl": "icons/all.junmeitu.png",
+      "requiredFormats": {
+        "contentFormat": "junmeitu-public"
+      }
     },
     {
       "id": "keiyoushi.zh.toonlook",
@@ -2563,7 +2764,10 @@
       "sha256": "0f695ce55e800357e82e62a68408383c5566e5142ca337fa8cc6abfaa8e8d108",
       "contentWarning": "nsfw",
       "nsfw": true,
-      "iconUrl": "icons/all.toonlook.png"
+      "iconUrl": "icons/all.toonlook.png",
+      "requiredFormats": {
+        "contentFormat": "toonlook-public"
+      }
     },
     {
       "id": "keiyoushi.zh.kanman",
@@ -2577,7 +2781,10 @@
       "ruleUrl": "rules/kanman.zh.json",
       "sha256": "a81e0a44476a9ab3c93289d7dd571a6fa3e2b60f97bfdd9df7c5b614f16356fa",
       "contentWarning": "safe",
-      "nsfw": false
+      "nsfw": false,
+      "requiredFormats": {
+        "contentFormat": "kanman-public"
+      }
     },
     {
       "id": "keiyoushi.all.naisho",
@@ -2592,7 +2799,10 @@
       "sha256": "2d99b125e661a657b54c6ecfac83f975f599626b5526f55bfee4e260f2b6130d",
       "contentWarning": "nsfw",
       "nsfw": true,
-      "iconUrl": "icons/all.naisho.png"
+      "iconUrl": "icons/all.naisho.png",
+      "requiredFormats": {
+        "contentFormat": "naisho-public"
+      }
     },
     {
       "id": "keiyoushi.zh.favcomic",
@@ -2607,7 +2817,10 @@
       "sha256": "4e9baa3ea3e4b10a8818410082c37249a3e54561de32b960be34b4347e2807d5",
       "contentWarning": "mixed",
       "nsfw": false,
-      "iconUrl": "icons/zh.favcomic.png"
+      "iconUrl": "icons/zh.favcomic.png",
+      "requiredFormats": {
+        "contentFormat": "favcomic-public"
+      }
     },
     {
       "id": "keiyoushi.zh.dragonballmultiverse",
@@ -2622,7 +2835,10 @@
       "sha256": "81ac67371bb4965b1217a1ded509279d6b91f72ee4edefcae0db45d2c25d9a3c",
       "contentWarning": "safe",
       "nsfw": false,
-      "iconUrl": "icons/all.dragonballmultiverse.png"
+      "iconUrl": "icons/all.dragonballmultiverse.png",
+      "requiredFormats": {
+        "contentFormat": "dbm-cn-public"
+      }
     },
     {
       "id": "keiyoushi.all.doujiva",
@@ -2637,7 +2853,10 @@
       "sha256": "dfc81216b27e7095e31c064ea8cf1691252403e94c1a22b13fcae3127558684f",
       "contentWarning": "nsfw",
       "nsfw": true,
-      "iconUrl": "icons/all.doujiva.png"
+      "iconUrl": "icons/all.doujiva.png",
+      "requiredFormats": {
+        "contentFormat": "doujiva-public"
+      }
     },
     {
       "id": "keiyoushi.zh.budingmanhua",
@@ -2666,7 +2885,10 @@
       "sha256": "d2a0c966798e663b022ed8190c7e3047281c5cdef80955160055a4eb3ab8aac7",
       "contentWarning": "nsfw",
       "nsfw": true,
-      "iconUrl": "icons/all.pandachaika.png"
+      "iconUrl": "icons/all.pandachaika.png",
+      "requiredFormats": {
+        "contentFormat": "pandachaika-public"
+      }
     },
     {
       "id": "keiyoushi.zh.roumanwu",
@@ -2681,7 +2903,10 @@
       "sha256": "24dba2a890917edad6302be869c0afbaefc302cb998ef8e769e9456121d3c89c",
       "contentWarning": "nsfw",
       "nsfw": true,
-      "iconUrl": "icons/zh.roumanwu.png"
+      "iconUrl": "icons/zh.roumanwu.png",
+      "requiredFormats": {
+        "contentFormat": "roumanwu-public"
+      }
     },
     {
       "id": "keiyoushi.zh.rumanhuaunoriginal",
@@ -2696,7 +2921,10 @@
       "sha256": "89d890443ac1acf5ff97666306f37928456422942341791e528cf31f1e46fe9c",
       "contentWarning": "safe",
       "nsfw": false,
-      "iconUrl": "icons/zh.rumanhuaunoriginal.png"
+      "iconUrl": "icons/zh.rumanhuaunoriginal.png",
+      "requiredFormats": {
+        "contentFormat": "rumanhua-clone-public"
+      }
     },
     {
       "id": "keiyoushi.zh.hanman18",
@@ -2711,7 +2939,10 @@
       "sha256": "4699cd1fe6f4a2585b43c25ad78c0f587a334dfa0b60cc1484fd3cdc8467772d",
       "contentWarning": "nsfw",
       "nsfw": true,
-      "iconUrl": "icons/shared.manga18.png"
+      "iconUrl": "icons/shared.manga18.png",
+      "requiredFormats": {
+        "contentFormat": "hanman18-public"
+      }
     },
     {
       "id": "keiyoushi.zh.jcomic",
@@ -2726,7 +2957,10 @@
       "sha256": "c3f81ca068ae7ead5c35e5eb4061c7afdd1f02d720740de25e7899e8bd12bc7e",
       "contentWarning": "nsfw",
       "nsfw": true,
-      "iconUrl": "icons/zh.jcomic.png"
+      "iconUrl": "icons/zh.jcomic.png",
+      "requiredFormats": {
+        "contentFormat": "jcomic-public"
+      }
     },
     {
       "id": "keiyoushi.zh.ahrigallery",
@@ -2741,7 +2975,10 @@
       "sha256": "2ffb46590bdd3310bb425f175119ca8fac13a0534f37a54b55bf693cab4dc496",
       "contentWarning": "nsfw",
       "nsfw": true,
-      "iconUrl": "icons/all.ahrigallery.png"
+      "iconUrl": "icons/all.ahrigallery.png",
+      "requiredFormats": {
+        "contentFormat": "ahri-gallery-public"
+      }
     },
     {
       "id": "keiyoushi.zh.xsnvshen",
@@ -2784,7 +3021,10 @@
       "baseUrl": "https://boylove.cc",
       "ruleUrl": "rules/boylove.zh.json",
       "sha256": "d2015ef2a989baf751ea510e5201abc9b2e5d4bb5b997659d03132606c431f6e",
-      "iconUrl": "icons/zh.boylove.png"
+      "iconUrl": "icons/zh.boylove.png",
+      "requiredFormats": {
+        "contentFormat": "boylove-public"
+      }
     }
   ]
 }
