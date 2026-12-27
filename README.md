@@ -21,6 +21,8 @@ https://raw.githubusercontent.com/Twfun/mihon-for-harmonyos-extebd/main/index.js
 - 云虫（原画）和雲蟲（原畫）分别提供中文和繁体目录。Honya 0.1.6 只显示插画，完整配文可在作品详情打开 WebView 查看。
 - ZealPlane 按单篇展示公开作品。Internet Archive 按卷展示早期漫画扫描件。
 - I Think I Like You 默认展示公开主系列，英语和西班牙语分别列出。其余作品可在「全部系列」查找，部分需要作者授权。
+- 布丁漫画默认按更新时间分页浏览，保留最近更新和点击榜。部分旧作的图片地址已失效。
+- DB New Hope 在补丁版按需读取章节内的图片，翻页时需要网络连接。
 - Cubari 使用公开链接搜索。补丁版支持粘贴 Imgur、ImgChest 和部分 Cubari 链接，不支持的图片代理会提示原因。
 - Renta! 亂搭支持新刊浏览和搜索。1.0.2 优先请求 WebP 或 JPEG 试阅图片。原版 0.1.6 只打开默认卷，默认卷没有试阅时可能无法阅读。补丁版只列出官网明确标注的普通级试阅卷。
 - 顶漫画、IndianManga、Project Suki、MangaDraft、国漫吧及迁移至新域名的 Manga Ball 需要新增的客户端解析支持。原版 0.1.6 不能仅靠同步订阅启用这些规则。国漫吧目录可加载，但图片服务器间歇返回 403 或 520。

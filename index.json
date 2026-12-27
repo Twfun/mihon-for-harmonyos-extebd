@@ -2862,15 +2862,15 @@
       "id": "keiyoushi.zh.budingmanhua",
       "name": "布丁漫画",
       "lang": "zh",
-      "version": "1.0.1",
-      "versionCode": 2,
+      "version": "1.0.2",
+      "versionCode": 3,
       "schema": "legado-v3",
-      "ruleUrl": "rules/budingmanhua.zh.json",
+      "ruleUrl": "rules/budingmanhua.zh.v1.0.2.json",
       "baseUrl": "https://hxy4.com",
-      "sha256": "af93433a8ae1e3e6bc3ce454d7ba847e3f52b99e9f36209403b7a726b90b6f4e",
+      "sha256": "aff272928179098a85b7c0286cd52b9a49acbf580436ee9ca6f4fc7bf7fbe526",
       "contentWarning": "mixed",
       "nsfw": false,
-      "description": "布丁漫画官网游客榜单、最近更新、名称搜索和公开章节，支持沿章内下一页完整读取。"
+      "description": "布丁漫画官网游客更新目录、最近更新、点击榜、名称搜索和公开章节。支持按页浏览和章内翻页。部分旧作的图片链接已失效。"
     },
     {
       "id": "keiyoushi.all.pandachaika",
