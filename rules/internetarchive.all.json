@@ -1,0 +1,35 @@
+{
+  "schema": "kazumi-comic-v1",
+  "id": "keiyoushi.all.internetarchive",
+  "name": "Internet Archive（早期漫画）",
+  "lang": "all",
+  "baseURL": "https://archive.org",
+  "version": "1.0.0",
+  "versionCode": 1,
+  "allowedHosts": [
+    "iiif.archive.org"
+  ],
+  "searchURL": "/advancedsearch.php?q=collection%3Acomics%20AND%20mediatype%3Atexts%20AND%20NOT%20access-restricted-item%3Atrue%20AND%20year%3A%5B1800%20TO%201929%5D%20AND%20title%3A%28@keyword%29&fl%5B%5D=identifier&fl%5B%5D=title&sort%5B%5D=downloads%20desc&rows=24&page=@page&output=json",
+  "searchList": "$.response.docs[*]",
+  "searchName": "$.title",
+  "searchResult": "@tmpl:https://iiif.archive.org/iiif/3/{{urlencode:$.identifier}}/manifest.json",
+  "searchCover": "@tmpl:/services/img/{{urlencode:$.identifier}}",
+  "exploreCategories": [
+    {
+      "name": "历史漫画",
+      "url": "/advancedsearch.php?q=collection%3Acomics%20AND%20mediatype%3Atexts%20AND%20NOT%20access-restricted-item%3Atrue%20AND%20year%3A%5B1800%20TO%201929%5D&fl%5B%5D=identifier&fl%5B%5D=title&sort%5B%5D=downloads%20desc&rows=24&page=@page&output=json"
+    },
+    {
+      "name": "最近收录",
+      "url": "/advancedsearch.php?q=collection%3Acomics%20AND%20mediatype%3Atexts%20AND%20NOT%20access-restricted-item%3Atrue%20AND%20year%3A%5B1800%20TO%201929%5D&fl%5B%5D=identifier&fl%5B%5D=title&sort%5B%5D=addeddate%20desc&rows=24&page=@page&output=json"
+    }
+  ],
+  "detailTitle": "$.label.none[0] || $.label.en[0]",
+  "detailCover": "$.thumbnail[0].id",
+  "detailIntro": "$.summary.none[0] || $.summary.en[0]",
+  "chapterList": "$",
+  "chapterName": "$.label.none[0] || $.label.en[0]",
+  "chapterUrl": "$.id",
+  "pageList": "$.items[*].items[*].items[*].body.id",
+  "description": "互联网档案馆公开历史漫画，按卷阅读。限 1800 至 1929 年有可用 IIIF 扫描页的馆藏，不含需借阅的图书。"
+}

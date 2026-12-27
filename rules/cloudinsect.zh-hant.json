@@ -1,0 +1,28 @@
+{
+  "schema": "kazumi-comic-v1",
+  "id": "keiyoushi.zh-hant.cloudinsect",
+  "name": "雲蟲（原畫）",
+  "lang": "zh-Hant",
+  "baseURL": "https://cloudinsect.com",
+  "version": "1.0.0",
+  "versionCode": 1,
+  "exploreCategories": [
+    {
+      "name": "雲蟲",
+      "url": "/"
+    }
+  ],
+  "exploreList": "main.site",
+  "exploreName": "#site-title@data-zh-hant",
+  "exploreResult": "@tmpl:{{baseUrl}}/",
+  "exploreCover": "@tmpl:{{baseUrl}}/assets/chapter-banners/chapter-0-prologue.jpg",
+  "detailTitle": "#site-title@data-zh-hant",
+  "detailAliases": "#site-title@data-en",
+  "detailIntro": "p.subtitle@data-zh-hant",
+  "detailCover": "@tmpl:{{baseUrl}}/assets/chapter-banners/chapter-0-prologue.jpg",
+  "chapterList": "nav.catalog a.chapter-row",
+  "chapterName": ".chapter-name@data-zh-hant",
+  "chapterUrl": "@href",
+  "pageList": "main.comic[data-lang-page=\"zhHant\"] figure.panel img@src",
+  "description": "WLOP 官網繁體目錄與公開畫頁。原作另有分欄配文，請在 WebView 閱讀完整圖文。"
+}

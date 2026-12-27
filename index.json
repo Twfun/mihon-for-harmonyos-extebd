@@ -3025,6 +3025,66 @@
       "requiredFormats": {
         "contentFormat": "boylove-public"
       }
+    },
+    {
+      "id": "keiyoushi.zh.cloudinsect",
+      "name": "云虫（原画）",
+      "lang": "zh",
+      "baseUrl": "https://cloudinsect.com",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "schema": "kazumi-comic-v1",
+      "ruleUrl": "rules/cloudinsect.zh.json",
+      "sha256": "d26f9b8c5f050c930da4bf9a183e05b5da0c65ca1dedb48f184d98276ce20435",
+      "description": "WLOP 官网中文目录及公开画页。原作另有分栏配文，请在 WebView 阅读完整图文。",
+      "nsfw": false,
+      "contentWarning": "safe",
+      "iconUrl": "icons/all.cloudinsect.png"
+    },
+    {
+      "id": "keiyoushi.zh-hant.cloudinsect",
+      "name": "雲蟲（原畫）",
+      "lang": "zh-Hant",
+      "baseUrl": "https://cloudinsect.com",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "schema": "kazumi-comic-v1",
+      "ruleUrl": "rules/cloudinsect.zh-hant.json",
+      "sha256": "5d003a21f1c29e2a2dd90a6736893a7a8332577609a29e3cf3223b043f4b262e",
+      "description": "WLOP 官網繁體目錄與公開畫頁。原作另有分欄配文，請在 WebView 閱讀完整圖文。",
+      "nsfw": false,
+      "contentWarning": "safe",
+      "iconUrl": "icons/all.cloudinsect.png"
+    },
+    {
+      "id": "keiyoushi.all.zealplane",
+      "name": "ZealPlane",
+      "lang": "all",
+      "baseUrl": "https://api.zealplane.com",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "schema": "kazumi-comic-v1",
+      "ruleUrl": "rules/zealplane.all.json",
+      "sha256": "d196b9ed9d7fb51efd0f39ab5c93cc3a2ad2250743ee46a0b93f33ef58754294",
+      "description": "官网公开作品，按站点单篇浏览。多话连载分条展示。",
+      "nsfw": false,
+      "contentWarning": "safe",
+      "iconUrl": "icons/all.zealplane.png"
+    },
+    {
+      "id": "keiyoushi.all.internetarchive",
+      "name": "Internet Archive（早期漫画）",
+      "lang": "all",
+      "baseUrl": "https://archive.org",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "schema": "kazumi-comic-v1",
+      "ruleUrl": "rules/internetarchive.all.json",
+      "sha256": "e1a977a38a521fdce2abeb2044deace556db8b9c229f960596b134ea4a7ff361",
+      "description": "互联网档案馆公开历史漫画，按卷阅读。限 1800 至 1929 年有可用 IIIF 扫描页的馆藏，不含需借阅的图书。",
+      "nsfw": false,
+      "contentWarning": "mixed",
+      "iconUrl": "icons/all.internetarchive.png"
     }
   ]
 }
