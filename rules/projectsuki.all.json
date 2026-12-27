@@ -1,0 +1,35 @@
+{
+  "schema": "kazumi-comic-v1",
+  "id": "keiyoushi.all.projectsuki",
+  "name": "Project Suki",
+  "lang": "all",
+  "baseURL": "https://projectsuki.com",
+  "version": "1.0.0",
+  "versionCode": 1,
+  "contentFormat": "projectsuki-public",
+  "exploreCategories": [
+    {
+      "name": "首页更新",
+      "url": "/"
+    }
+  ],
+  "exploreList": "div.item",
+  "exploreName": "img.thumbnail@title || .details .title a@text",
+  "exploreResult": ".float-left a[href^=\"/book/\"]@href",
+  "exploreCover": "img.thumbnail@src",
+  "searchURL": "/search?page={{offset:1}}&q=@keyword",
+  "searchList": "div.browse",
+  "searchName": ".details h4 a@text",
+  "searchResult": ".details h4 a[href^=\"/book/\"]@href",
+  "searchCover": "img.browse@src",
+  "detailTitle": "h2[itemprop=\"title\"]@text",
+  "detailAuthor": "a[href*=\"&author=\"]@text",
+  "detailCover": "meta[property=\"og:image\"]@content",
+  "detailIntro": "meta[property=\"og:description\"]@content",
+  "detailTags": "[itemprop=\"genre\"] a@text",
+  "chapterList": "td a[href^=\"/read/\"]",
+  "chapterName": "@text",
+  "chapterUrl": "@href",
+  "pageList": "img[src*=\"/images/gallery/\"]@src",
+  "description": "官网首页与站内搜索，仅读取游客可查看的公开图集。部分作品仅提供介绍或外部链接。"
+}

@@ -1,0 +1,32 @@
+{
+  "schema": "kazumi-comic-v1",
+  "id": "keiyoushi.zh-hant.renta",
+  "name": "Renta! 亂搭（官方試閱）",
+  "lang": "zh-Hant",
+  "baseURL": "https://tw.myrenta.com",
+  "version": "1.0.0",
+  "versionCode": 1,
+  "allowedHosts": [
+    "re-reader.myrenta.com"
+  ],
+  "exploreCategories": [
+    {
+      "name": "新刊試閱",
+      "url": "/"
+    }
+  ],
+  "exploreList": "a.shadow-div-wrapper[href^=\"/title/\"]",
+  "exploreName": "p.font-bold@text",
+  "exploreResult": "@href",
+  "exploreCover": "picture img@src",
+  "detailTitle": "#book-info[data-is-adult=\"0\"]@data-book-name",
+  "detailAuthor": "a[data-gtm=\"author\"]@text",
+  "detailCover": "meta[property=\"og:image\"]@content",
+  "detailIntro": "meta[name=\"description\"]@content",
+  "detailTags": "#book-info@data-category",
+  "chapterList": "#book-info[data-is-adult=\"0\"][data-tid]",
+  "chapterName": "@data-vol-name",
+  "chapterUrl": "@tmpl:https://re-reader.myrenta.com/epub/sample/{{@data-tid}}?caps=avif,webp,jpeg",
+  "pageList": "$.pages[*].src",
+  "description": "首頁上架作品的官方公開試閱。Honya 0.1.6 僅讀取首頁所列卷次，不含購買、登入或限制級內容。"
+}

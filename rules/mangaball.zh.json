@@ -3,9 +3,9 @@
   "id": "keiyoushi.zh.mangaball",
   "name": "Manga Ball",
   "lang": "zh",
-  "version": "1.0.2",
-  "versionCode": 3,
-  "baseURL": "https://mangaball.com",
+  "version": "1.0.3",
+  "versionCode": 4,
+  "baseURL": "https://mangaball.net",
   "contentFormat": "mangaball-public",
   "headers": {
     "X-Requested-With": "XMLHttpRequest"
@@ -35,6 +35,6 @@
   "chapterName": "$.name",
   "chapterUrl": "@tmpl:/api/v1/chapter-detail?chapter_id={{$.id}}",
   "pageList": "$.data.chapter.pages[*]",
-  "description": "官方公開中文目錄，僅顯示公開發布的各種中文語碼章節。目錄使用同站只讀 POST。目前支援已實測的 chikorita.red-and-blue.net 公開頁圖。不含瀏覽次數回報，超過現有響應上限的目錄待支持。 官方明列的封面鏡像優先，原相簿封面主機在抽樣中返回 HTTP 403。",
+  "description": "官方新域名的中文目录。仅显示公开发布的中文章节，部分作品只有介绍，超长目录可能超过响应上限。需要支持新域名的客户端。",
   "detailTags": "$.data.tags[*].name"
 }

@@ -1,0 +1,36 @@
+{
+  "schema": "kazumi-comic-v1",
+  "id": "keiyoushi.zh.dingmanhua",
+  "name": "顶漫画",
+  "lang": "zh",
+  "baseURL": "https://www.dingmanhua.com",
+  "version": "1.0.0",
+  "versionCode": 1,
+  "contentFormat": "dingmanhua-public",
+  "exploreCategories": [
+    {
+      "name": "最近更新",
+      "url": "/new?page=@page"
+    },
+    {
+      "name": "人气榜",
+      "url": "/hot"
+    }
+  ],
+  "searchURL": "/search?query=@keyword&page=@page",
+  "searchList": ".manga-card, .update-item, .all-rank-winner, .all-rank-row, .rank-row",
+  "searchName": "img@alt",
+  "searchResult": "@href || a[href^=\"/comic/\"]@href",
+  "searchCover": "img@data-src",
+  "detailTitle": "#mangaTitle@text",
+  "detailAuthor": "#mangaAuthor@text",
+  "detailCover": "#mangaCover@src",
+  "detailIntro": "#mangaDescription@text",
+  "detailTags": "#mangaTags .tag@text",
+  "detailStatus": ".meta-status .meta-value@text",
+  "chapterList": "a.chaper-btn",
+  "chapterName": ".chapter-title@text",
+  "chapterUrl": "@href",
+  "pageList": "img[data-src]@data-src",
+  "description": "官方游客最新更新、人气榜、名称搜索和完整公开目录。仅显示站点公开提供页图的章节。"
+}

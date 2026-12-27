@@ -1,0 +1,39 @@
+{
+  "schema": "kazumi-comic-v1",
+  "id": "keiyoushi.all.indianmanga",
+  "name": "IndianManga",
+  "lang": "all",
+  "baseURL": "https://indianmanga.com",
+  "version": "1.0.0",
+  "versionCode": 1,
+  "contentFormat": "indianmanga-public",
+  "exploreCategories": [
+    {
+      "name": "人气榜",
+      "url": "/api/manga?limit=20&offset={{offset:20}}&sort=popular"
+    },
+    {
+      "name": "新作",
+      "url": "/api/manga?limit=20&offset={{offset:20}}&sort=newest"
+    }
+  ],
+  "searchURL": "/api/manga?limit=20&offset={{offset:20}}&q=@keyword",
+  "searchList": "$.items[?(@.has_free_chapters == true)]",
+  "searchName": "$.title",
+  "searchResult": "@tmpl:/api/manga/{{$.slug}}",
+  "searchCover": "$.cover_image_url",
+  "searchAuthor": "$.creator.name",
+  "detailTitle": "$.title",
+  "detailCover": "$.cover_image_url",
+  "detailAuthor": "$.creator.name",
+  "detailTags": "$.genres[*] || $.genre",
+  "detailIntro": "$.synopsis",
+  "detailStatus": "$.status",
+  "tocUrl": "@tmpl:/api/manga/{{$.slug}}/chapters?limit=500",
+  "chapterList": "$.items[?(@.is_free == true)]",
+  "chapterName": "$.title",
+  "chapterUrl": "$.chapter_number",
+  "chapterTime": "$.published_at",
+  "pageList": "$.panels[*].image_url",
+  "description": "官方多语言原创作品，提供人气、新作与搜索。仅收录明确向游客公开的免费章节，图片地址有时效。"
+}

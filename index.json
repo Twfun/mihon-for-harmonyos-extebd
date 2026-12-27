@@ -1737,12 +1737,12 @@
       "name": "拷贝漫画",
       "lang": "zh",
       "baseUrl": "https://api.2026copy.com",
-      "version": "1.1.0",
-      "versionCode": 2,
+      "version": "1.1.1",
+      "versionCode": 3,
       "schema": "kazumi-comic-v1",
-      "ruleUrl": "rules/copymanga.json",
-      "sha256": "fc3c27ccfaaf419c64a833028d22778b268cc2c200e4daab380e20ee80f8748b",
-      "description": "公开游客完整章节分组，依原站words还原全部页序",
+      "ruleUrl": "rules/copymanga.json?rev=c653b49a332080ec",
+      "sha256": "c653b49a332080ec4e070e20688e3d804a7491c5f3130016c2b4dc74b0f80fdf",
+      "description": "游客接口的最新、冒险、热血、奇幻等分类和搜索。按原站提供的顺序显示图片，锁定或未开放的章节不读取。",
       "nsfw": false,
       "contentWarning": "mixed",
       "iconUrl": "icons/zh.kaobeimanhua.png",
@@ -2165,15 +2165,15 @@
       "id": "keiyoushi.zh.mangaball",
       "name": "Manga Ball",
       "lang": "zh",
-      "version": "1.0.2",
-      "versionCode": 3,
-      "baseUrl": "https://mangaball.com",
+      "version": "1.0.3",
+      "versionCode": 4,
+      "baseUrl": "https://mangaball.net",
       "schema": "kazumi-comic-v1",
-      "ruleUrl": "rules/mangaball.zh.json?rev=6f8bfe022f3131ed",
-      "sha256": "6f8bfe022f3131edd20f44612f4840bfedcf38ffba08618c664189b3cde46ae8",
+      "ruleUrl": "rules/mangaball.zh.json?rev=bb3434e262b88567",
+      "sha256": "bb3434e262b88567226cf09f7c2922831ef90f893796b1981905de2216021ea5",
       "contentWarning": "mixed",
       "nsfw": false,
-      "description": "官方公開中文目錄，僅顯示公開發布的各種中文語碼章節。目錄使用同站只讀 POST。目前支援已實測的 chikorita.red-and-blue.net 公開頁圖。不含瀏覽次數回報，超過現有響應上限的目錄待支持。 官方明列的封面鏡像優先，原相簿封面主機在抽樣中返回 HTTP 403。",
+      "description": "官方新域名的中文目录。仅显示公开发布的中文章节，部分作品只有介绍，超长目录可能超过响应上限。需要支持新域名的客户端。",
       "iconUrl": "icons/all.mangaball.png",
       "requiredFormats": {
         "contentFormat": "mangaball-public"
@@ -2539,15 +2539,15 @@
       "id": "keiyoushi.zh.manhuawu",
       "name": "漫画屋",
       "lang": "zh",
-      "version": "1.0.0",
-      "versionCode": 1,
+      "version": "1.0.1",
+      "versionCode": 2,
       "schema": "kazumi-comic-v1",
-      "ruleUrl": "rules/manhuawu.zh.json",
+      "ruleUrl": "rules/manhuawu.zh.json?rev=a5d4506b67e4913d",
       "baseUrl": "https://www.mhua5.com",
-      "sha256": "fbdc78a7d397f193eb55ce401378a5fd7d8c396bbfc64b4663a7400ad9e53611",
+      "sha256": "a5d4506b67e4913d943a713111e36cf7603bc3a3ccc88fd4c2dd8654af8d10ef",
       "contentWarning": "safe",
       "nsfw": false,
-      "description": "漫画屋官网游客搜索、最近更新与公开章节。读图只使用官网标注免费且无需会员的章节。",
+      "description": "官网首页推荐、名称搜索及章节目录。只读官网标注免费的游客章节，部分图片受站点访问限制。",
       "iconUrl": "icons/zh.manhuawu.png",
       "requiredFormats": {
         "contentFormat": "manhuawu-public"
@@ -3085,6 +3085,111 @@
       "nsfw": false,
       "contentWarning": "mixed",
       "iconUrl": "icons/all.internetarchive.png"
+    },
+    {
+      "id": "keiyoushi.zh.dingmanhua",
+      "name": "顶漫画",
+      "lang": "zh",
+      "baseUrl": "https://www.dingmanhua.com",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "schema": "kazumi-comic-v1",
+      "ruleUrl": "rules/dingmanhua.zh.json?rev=430d173e2e99a980",
+      "sha256": "430d173e2e99a9809e5fec24820d22fd94b45dccf09a636fad7a4ea588bc04eb",
+      "description": "官方游客最新更新、人气榜、名称搜索和完整公开目录。仅显示站点公开提供页图的章节。",
+      "nsfw": false,
+      "contentWarning": "mixed",
+      "iconUrl": "icons/zh.dingmanhua.png",
+      "requiredFormats": {
+        "contentFormat": "dingmanhua-public"
+      }
+    },
+    {
+      "id": "keiyoushi.all.indianmanga",
+      "name": "IndianManga",
+      "lang": "all",
+      "baseUrl": "https://indianmanga.com",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "schema": "kazumi-comic-v1",
+      "ruleUrl": "rules/indianmanga.all.json?rev=bfe159c00c597ce7",
+      "sha256": "bfe159c00c597ce70776757987eb310ef34f47e0753cd208f3042c0a7dcb5d12",
+      "description": "官方多语言原创作品，提供人气、新作与搜索。仅收录明确向游客公开的免费章节，图片地址有时效。",
+      "nsfw": false,
+      "contentWarning": "mixed",
+      "iconUrl": "icons/all.indianmanga.png",
+      "requiredFormats": {
+        "contentFormat": "indianmanga-public"
+      }
+    },
+    {
+      "id": "keiyoushi.all.projectsuki",
+      "name": "Project Suki",
+      "lang": "all",
+      "baseUrl": "https://projectsuki.com",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "schema": "kazumi-comic-v1",
+      "ruleUrl": "rules/projectsuki.all.json?rev=2a2a4c0f8e9286d7",
+      "sha256": "2a2a4c0f8e9286d7c5bb1788311c0212b62d537f0b67e3c8e2e53f5108987dec",
+      "description": "官网首页与站内搜索，仅读取游客可查看的公开图集。部分作品仅提供介绍或外部链接。",
+      "nsfw": false,
+      "contentWarning": "safe",
+      "iconUrl": "icons/all.projectsuki.png",
+      "requiredFormats": {
+        "contentFormat": "projectsuki-public"
+      }
+    },
+    {
+      "id": "keiyoushi.all.mangadraft",
+      "name": "MangaDraft",
+      "lang": "all",
+      "baseUrl": "https://www.mangadraft.com",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "schema": "kazumi-comic-v1",
+      "ruleUrl": "rules/mangadraft.all.json?rev=53535d77c0608855",
+      "sha256": "53535d77c0608855b913dd7b74957ab28eeef9c2774470e8928e06737d737cd1",
+      "description": "官网多语言原创漫画，按人气或新作浏览。仅展示无年龄限制作品的公开免费章节。",
+      "nsfw": false,
+      "contentWarning": "safe",
+      "iconUrl": "icons/all.mangadraft.png",
+      "requiredFormats": {
+        "contentFormat": "mangadraft-public"
+      }
+    },
+    {
+      "id": "keiyoushi.zh-hant.renta",
+      "name": "Renta! 亂搭（官方試閱）",
+      "lang": "zh-Hant",
+      "baseUrl": "https://tw.myrenta.com",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "schema": "kazumi-comic-v1",
+      "ruleUrl": "rules/renta.zh-hant.json?rev=c213a7e5cb706b04",
+      "sha256": "c213a7e5cb706b04610af072df40c869cbf4ff6c30f81bdeaa70eb1b42fafe1c",
+      "description": "首頁上架作品的官方公開試閱。Honya 0.1.6 僅讀取首頁所列卷次，不含購買、登入或限制級內容。",
+      "nsfw": false,
+      "contentWarning": "mixed",
+      "iconUrl": "icons/zh.renta.png"
+    },
+    {
+      "id": "keiyoushi.zh.guoman8",
+      "name": "国漫吧",
+      "lang": "zh",
+      "baseUrl": "https://www.guoman8.cc",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "schema": "kazumi-comic-v1",
+      "ruleUrl": "rules/guoman8.zh.json?rev=876399a657304994",
+      "sha256": "876399a657304994d6cc11716b04238bf82d71c4aed188a345dcd331d62d346c",
+      "description": "最近更新、人气榜和名称搜索。按组显示公开目录，部分旧章节图片服务器可能不可用。",
+      "nsfw": false,
+      "contentWarning": "mixed",
+      "iconUrl": "icons/zh.guoman8.png",
+      "requiredFormats": {
+        "contentFormat": "guoman8-public"
+      }
     }
   ]
 }

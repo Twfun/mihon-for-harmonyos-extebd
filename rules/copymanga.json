@@ -2,14 +2,16 @@
   "schema": "kazumi-comic-v1",
   "id": "copymanga",
   "name": "拷贝漫画",
-  "version": "1.1.0",
-  "versionCode": 2,
+  "version": "1.1.1",
+  "versionCode": 3,
   "lang": "zh",
   "baseURL": "https://api.2026copy.com",
   "allowedHosts": [
     "api.2026copy.com",
     "www.2026copy.com",
-    "sc.mangafunb.fun"
+    "sc.mangafunb.fun",
+    "sm.mangafunb.fun",
+    "so.mangafunb.fun"
   ],
   "headers": {
     "User-Agent": "COPY/2.3.0",
@@ -30,16 +32,16 @@
       "url": "/api/v3/comics?limit=20&offset={{offset:20}}&ordering=-datetime_updated"
     },
     {
-      "name": "少年",
-      "url": "/api/v3/comics?limit=20&offset={{offset:20}}&ordering=-datetime_updated&theme=shaonian"
+      "name": "冒险",
+      "url": "/api/v3/comics?limit=20&offset={{offset:20}}&ordering=-datetime_updated&theme=maoxian"
     },
     {
-      "name": "青年",
-      "url": "/api/v3/comics?limit=20&offset={{offset:20}}&ordering=-datetime_updated&theme=qingnian"
+      "name": "热血",
+      "url": "/api/v3/comics?limit=20&offset={{offset:20}}&ordering=-datetime_updated&theme=rexue"
     },
     {
-      "name": "少女",
-      "url": "/api/v3/comics?limit=20&offset={{offset:20}}&ordering=-datetime_updated&theme=shaonv"
+      "name": "奇幻",
+      "url": "/api/v3/comics?limit=20&offset={{offset:20}}&ordering=-datetime_updated&theme=qihuan"
     },
     {
       "name": "搞笑",
@@ -48,6 +50,14 @@
     {
       "name": "爱情",
       "url": "/api/v3/comics?limit=20&offset={{offset:20}}&ordering=-datetime_updated&theme=aiqing"
+    },
+    {
+      "name": "校园",
+      "url": "/api/v3/comics?limit=20&offset={{offset:20}}&ordering=-datetime_updated&theme=xiaoyuan"
+    },
+    {
+      "name": "竞技",
+      "url": "/api/v3/comics?limit=20&offset={{offset:20}}&ordering=-datetime_updated&theme=jingji"
     }
   ],
   "exploreList": "$.results.list[*]",
@@ -66,7 +76,7 @@
   "chapterUrl": "@tmpl:/api/v3/comic/{{$.comic_path_word}}/chapter2/{{$.uuid}}?platform=1",
   "chapterTime": "$.datetime_created",
   "pageList": "$.results.chapter.contents[*].url",
-  "description": "公开游客完整章节分组，依原站words还原全部页序",
+  "description": "游客接口的最新、冒险、热血、奇幻等分类和搜索。按原站提供的顺序显示图片，锁定或未开放的章节不读取。",
   "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/zh/kaobeimanhua/res/mipmap-xhdpi/ic_launcher.png",
   "contentFormat": "copymanga-public"
 }
