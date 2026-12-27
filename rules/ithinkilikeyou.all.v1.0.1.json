@@ -1,0 +1,31 @@
+{
+  "bookSourceName": "I Think I Like You",
+  "bookSourceUrl": "https://ithinkilikeyou.net",
+  "bookSourceGroup": "all",
+  "bookSourceType": 2,
+  "searchUrl": "/wp-json/wp/v2/series?search={{key}}&per_page=100&_embed=wp:featuredmedia&_fields=id,slug,title,_links.wp:featuredmedia,_embedded",
+  "exploreUrl": "English::/wp-json/wp/v2/series?slug=i-think-i-like-you&per_page=1&_embed=wp:featuredmedia&_fields=id,slug,title,_links.wp:featuredmedia,_embedded\nEspañol::/wp-json/wp/v2/series?slug=creo-que-te-quiero&per_page=1&_embed=wp:featuredmedia&_fields=id,slug,title,_links.wp:featuredmedia,_embedded\n全部系列::/wp-json/wp/v2/series?per_page=100&_embed=wp:featuredmedia&_fields=id,slug,title,_links.wp:featuredmedia,_embedded",
+  "ruleSearch": {
+    "bookList": "$[*]",
+    "name": "$.title.rendered",
+    "bookUrl": "@tmpl:/wp-json/wp/v2/series?slug={{$.slug}}&per_page=1&_embed=wp:featuredmedia&_fields=id,slug,title,_links.wp:featuredmedia,_embedded",
+    "coverUrl": "$._embedded['wp:featuredmedia'][0].source_url"
+  },
+  "ruleBookInfo": {
+    "name": "$[0].title.rendered",
+    "coverUrl": "$[0]._embedded['wp:featuredmedia'][0].source_url",
+    "tocUrl": "@tmpl:/series/{{$[0].slug}}/"
+  },
+  "ruleToc": {
+    "chapterList": "#comic-list li.comic",
+    "chapterName": "@itily-chapter-title",
+    "chapterUrl": "a@href",
+    "updateTime": ".comic-post-date@text",
+    "nextTocUrl": "nav.pagination a.next@href"
+  },
+  "ruleContent": {
+    "content": "#spliced-comic img[class*=wp-image-]@src"
+  },
+  "enabled": true,
+  "bookSourceComment": "主系列依英語、西班牙語分開瀏覽，全部系列與搜尋保留作者的其他作品。僅顯示官網對訪客公開的章節，不含 Patreon 會員內容。"
+}
