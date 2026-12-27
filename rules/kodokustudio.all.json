@@ -1,6 +1,6 @@
 {
   "bookSourceName": "Kodoku Studio",
-  "bookSourceUrl": "https://kodokueasyaccess.com",
+  "bookSourceUrl": "https://kodokustudio.com",
   "bookSourceGroup": "all",
   "bookSourceType": 2,
   "exploreUrl": "公开作品::/api/series",
@@ -24,8 +24,5 @@
   },
   "ruleContent": {
     "content": "@json:$.images[*].url"
-  },
-  "allowedHosts": [
-    "kodokustudio.com"
-  ]
+  }
 }

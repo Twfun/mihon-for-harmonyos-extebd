@@ -2,8 +2,8 @@
   "schema": "kazumi-comic-v1",
   "id": "keiyoushi.zh.guazimanhua",
   "name": "瓜子漫画",
-  "version": "1.6.7",
-  "versionCode": 106007,
+  "version": "1.6.8",
+  "versionCode": 106008,
   "lang": "zh",
   "baseURL": "https://www.guazimanhua.com",
   "allowedHosts": [
@@ -30,12 +30,15 @@
   "searchCover": "img.cover@src",
   "detailTitle": "#cinema-title@text",
   "detailCover": ".cinema-info img.cover@src || img.cover@src",
-  "detailDescription": ".cinema-info p@text",
   "chapterList": "section.chapters a[href*=chapter.php]",
   "chapterName": "@text",
   "chapterUrl": "@href",
   "chapterReverse": true,
   "pageList": "img.reading-image@src",
   "description": "中文国漫、日漫与全彩韩漫高清在线阅读站",
-  "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/zh/guazimanhua/res/mipmap-xhdpi/ic_launcher.png"
+  "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/zh/guazimanhua/res/mipmap-xhdpi/ic_launcher.png",
+  "detailIntro": ".mobile-comic-desc@text || .cinema-info p@text",
+  "detailAuthor": ".cinema-strip div:first-child b@text",
+  "detailTags": ".cinema-info .meta a.badge@text",
+  "detailStatus": ".mobile-comic-meta@textNodes"
 }
